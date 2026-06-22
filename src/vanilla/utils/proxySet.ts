@@ -294,6 +294,6 @@ export function proxySet<T>(initialValues?: Iterable<T> | null) {
   Object.seal(proxiedObject)
 
   return proxiedObject as InternalProxySet<T> & {
-    $$valtioSnapshot: Omit<InternalProxySet<T>, 'set' | 'delete' | 'clear'>
+    $$valtioSnapshot: Omit<InternalProxySet<T>, 'add' | 'delete' | 'clear'>
   }
 }

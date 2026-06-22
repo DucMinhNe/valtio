@@ -352,6 +352,7 @@ describe('proxySet', () => {
       const state = proxySet()
       const snap = snapshot(state)
 
+      // @ts-expect-error - snapshot should not be able to mutate
       expect(() => snap.add('foo')).toThrow(
         'Cannot perform mutations on a snapshot',
       )
